@@ -1,11 +1,11 @@
-# Shadow compare, 2026-11-29T01:33:54.237Z
+# Shadow compare, 2026-11-29T10:50:44.032Z
 
 | Branch | Same | Same but time | Different | Only live | Only shadow |
 |---|---|---|---|---|---|
 | games-data | 0 | 0 | 0 | 0 | 63 |
-| race-data | 0 | 0 | 0 | 0 | 22 |
+| race-data | 0 | 0 | 0 | 0 | 23 |
 | blocks-data | 0 | 0 | 0 | 0 | 1 |
-| vhp-data | 0 | 0 | 0 | 0 | 103 |
+| vhp-data | 0 | 0 | 0 | 0 | 84 |
 | names-data | 0 | 0 | 0 | 0 | 1 |
 | stats-data | 0 | 0 | 0 | 0 | 1 |
 | prize-settings | 0 | 0 | 0 | 0 | 1 |
@@ -67,12 +67,12 @@
 - vault/W2.json
 - vault/W3.json
 - vault/W4.json
+- vault/W5.json
 
 ## blocks-data: only in shadow
 - recent-blocks.json
 
 ## vhp-data: only in shadow
-- d/1404.json
 - d/1405.json
 - d/1406.json
 - d/1407.json
@@ -102,6 +102,7 @@
 - d/1431.json
 - d/1432.json
 - d/1433.json
+- d/1434.json
 
 ## names-data: only in shadow
 - names.json
