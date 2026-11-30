@@ -1,11 +1,11 @@
-# Shadow compare, 2026-11-30T01:35:55.479Z
+# Shadow compare, 2026-11-30T12:05:49.308Z
 
 | Branch | Same | Same but time | Different | Only live | Only shadow |
 |---|---|---|---|---|---|
-| games-data | 0 | 0 | 0 | 0 | 65 |
-| race-data | 0 | 0 | 0 | 0 | 29 |
+| games-data | 0 | 0 | 0 | 0 | 75 |
+| race-data | 0 | 0 | 0 | 0 | 30 |
 | blocks-data | 0 | 0 | 0 | 0 | 1 |
-| vhp-data | 0 | 0 | 0 | 0 | 101 |
+| vhp-data | 0 | 0 | 0 | 0 | 82 |
 | names-data | 0 | 0 | 0 | 0 | 1 |
 | stats-data | 0 | 0 | 0 | 0 | 1 |
 | prize-settings | 0 | 0 | 0 | 0 | 1 |
@@ -16,11 +16,13 @@
 - README.md
 - blockx/P003.json
 - blockx/P004.json
+- blockx/P005.json
 - blockx/W001.json
 - blockx/W002.json
 - blockx/W003.json
 - blockx/W004.json
 - blockx/W005.json
+- blockx/W006.json
 - blockx/X004-0.json
 - blockx/X004-1.json
 - blockx/X004-2.json
@@ -35,14 +37,12 @@
 - blockx/X005-4.json
 - blockx/X005-5.json
 - blockx/X005-6.json
-- blockx/board.json
-- blockx/index.json
-- blockx/vault/.gitkeep
-- blockx/vault/W3.json
-- blockx/vault/W4.json
-- bracket/W003.json
-- bracket/W004.json
-- bracket/W005.json
+- blockx/X006-0.json
+- blockx/X006-1.json
+- blockx/X006-2.json
+- blockx/X006-3.json
+- blockx/X006-4.json
+- blockx/X006-5.json
 
 ## race-data: only in shadow
 - R003.json
@@ -58,6 +58,7 @@
 - R006-4.json
 - R006.json
 - T005.json
+- T006.json
 - W001.json
 - W002.json
 - W003.json
@@ -79,7 +80,6 @@
 - recent-blocks.json
 
 ## vhp-data: only in shadow
-- d/1405.json
 - d/1406.json
 - d/1407.json
 - d/1408.json
@@ -109,6 +109,7 @@
 - d/1432.json
 - d/1433.json
 - d/1434.json
+- d/1435.json
 
 ## names-data: only in shadow
 - names.json
