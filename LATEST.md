@@ -1,4 +1,4 @@
-# Shadow compare, 2026-12-03T19:51:19.942Z
+# Shadow compare, 2026-12-04T10:24:32.761Z
 
 | Branch | Same | Same but time | Different | Only live | Only shadow |
 |---|---|---|---|---|---|
@@ -80,7 +80,6 @@
 - recent-blocks.json
 
 ## vhp-data: only in shadow
-- d/1409.json
 - d/1410.json
 - d/1411.json
 - d/1412.json
@@ -110,6 +109,7 @@
 - d/1436.json
 - d/1437.json
 - d/1438.json
+- d/1439.json
 
 ## names-data: only in shadow
 - names.json
