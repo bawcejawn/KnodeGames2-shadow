@@ -1,11 +1,11 @@
-# Shadow compare, 2026-12-06T18:14:35.612Z
+# Shadow compare, 2026-12-07T00:31:03.337Z
 
 | Branch | Same | Same but time | Different | Only live | Only shadow |
 |---|---|---|---|---|---|
 | games-data | 0 | 0 | 0 | 0 | 76 |
 | race-data | 0 | 0 | 0 | 0 | 32 |
 | blocks-data | 0 | 0 | 0 | 0 | 1 |
-| vhp-data | 0 | 0 | 0 | 0 | 88 |
+| vhp-data | 0 | 0 | 0 | 0 | 96 |
 | names-data | 0 | 0 | 0 | 0 | 1 |
 | stats-data | 0 | 0 | 0 | 0 | 1 |
 | prize-settings | 0 | 0 | 0 | 0 | 1 |
