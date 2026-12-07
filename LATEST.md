@@ -1,9 +1,9 @@
-# Shadow compare, 2026-12-07T00:31:03.337Z
+# Shadow compare, 2026-12-07T10:20:28.755Z
 
 | Branch | Same | Same but time | Different | Only live | Only shadow |
 |---|---|---|---|---|---|
-| games-data | 0 | 0 | 0 | 0 | 76 |
-| race-data | 0 | 0 | 0 | 0 | 32 |
+| games-data | 0 | 0 | 0 | 0 | 103 |
+| race-data | 0 | 0 | 0 | 0 | 39 |
 | blocks-data | 0 | 0 | 0 | 0 | 1 |
 | vhp-data | 0 | 0 | 0 | 0 | 96 |
 | names-data | 0 | 0 | 0 | 0 | 1 |
@@ -23,6 +23,7 @@
 - blockx/W004.json
 - blockx/W005.json
 - blockx/W006.json
+- blockx/W007.json
 - blockx/X004-0.json
 - blockx/X004-1.json
 - blockx/X004-2.json
@@ -42,7 +43,6 @@
 - blockx/X006-2.json
 - blockx/X006-3.json
 - blockx/X006-4.json
-- blockx/X006-5.json
 
 ## race-data: only in shadow
 - R003.json
@@ -57,24 +57,24 @@
 - R006-3.json
 - R006-4.json
 - R006.json
+- R007-1.json
+- R007-2.json
+- R007-3.json
+- R007-4.json
+- R007.json
 - T005.json
 - T006.json
+- T007.json
 - W001.json
 - W002.json
 - W003.json
 - W004.json
 - W005.json
 - W006.json
+- W007.json
 - board.json
 - index.json
 - vault/PENDING-W2.json
-- vault/PENDING-W3.json
-- vault/PENDING-W4.json
-- vault/PENDING-W5.json
-- vault/W1.json
-- vault/W2.json
-- vault/W3.json
-- vault/W4.json
 
 ## blocks-data: only in shadow
 - recent-blocks.json
