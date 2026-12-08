@@ -1,11 +1,11 @@
-# Shadow compare, 2026-12-08T11:09:38.453Z
+# Shadow compare, 2026-12-08T22:33:48.643Z
 
 | Branch | Same | Same but time | Different | Only live | Only shadow |
 |---|---|---|---|---|---|
 | games-data | 0 | 0 | 0 | 0 | 107 |
 | race-data | 0 | 0 | 0 | 0 | 39 |
 | blocks-data | 0 | 0 | 0 | 0 | 1 |
-| vhp-data | 0 | 0 | 0 | 0 | 102 |
+| vhp-data | 0 | 0 | 0 | 0 | 90 |
 | names-data | 0 | 0 | 0 | 0 | 1 |
 | stats-data | 0 | 0 | 0 | 0 | 1 |
 | prize-settings | 0 | 0 | 0 | 0 | 1 |
@@ -80,7 +80,6 @@
 - recent-blocks.json
 
 ## vhp-data: only in shadow
-- d/1413.json
 - d/1414.json
 - d/1415.json
 - d/1416.json
@@ -110,6 +109,7 @@
 - d/1440.json
 - d/1441.json
 - d/1442.json
+- d/1443.json
 
 ## names-data: only in shadow
 - names.json
